@@ -34,4 +34,5 @@ Other options are CSS styling options or similar options for setting K2 items.
                   
 ![](https://github.com/mostafa272/everythingaccordion/blob/master/back6.png)                  
                           
-
+## Download:                        
+https://www.codester.com/items/15367/everything-accordion-a-module-for-joomla-content
