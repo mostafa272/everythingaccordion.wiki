@@ -4,3 +4,5 @@
                            
 ![](https://github.com/mostafa272/everythingaccordion/blob/master/demo3.png)                          
                      
+## Download:                      
+https://www.codester.com/items/15367/everything-accordion-a-module-for-joomla-content
